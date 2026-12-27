@@ -1,0 +1,28 @@
+# Configuração real: nunca versionar (contém a infraestrutura monitorada)
+config.json
+settings.json
+
+# Relatórios e dados locais
+NOC-EXPORTS/
+reports/
+*.pdf
+history*.json
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build (PyInstaller)
+build/
+dist/
+*.egg-info/
+
+# Sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
