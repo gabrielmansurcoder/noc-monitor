@@ -1,0 +1,32 @@
+{
+    "1 - Servidores": [
+        {
+            "ip": "192.0.2.10",
+            "name": "servidor-exemplo-01"
+        },
+        {
+            "ip": "192.0.2.11",
+            "name": "servidor-exemplo-02"
+        }
+    ],
+    "2 - Rede": [
+        {
+            "ip": "198.51.100.1",
+            "name": "roteador-exemplo"
+        },
+        {
+            "ip": "198.51.100.2",
+            "name": "switch-exemplo"
+        }
+    ],
+    "3 - Servi\u00e7os": [
+        {
+            "ip": "203.0.113.53",
+            "name": "dns-exemplo"
+        },
+        {
+            "ip": "127.0.0.1",
+            "name": "localhost"
+        }
+    ]
+}

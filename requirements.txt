@@ -1,0 +1,8 @@
+# PySide6 (Qt6) em vez de PyQt5: biblioteca atual, com suporte oficial
+# ao Python 3.14 (o PyQt5 parou no Qt 5.15, sem suporte ao 3.14).
+# A faixa de versao deixa o pip escolher o pacote certo para o seu Python
+# (3.10 a 3.14) sem precisar trocar de interpretador.
+PySide6-Essentials>=6.10,<7.0
+qasync==0.27.1
+# ReportLab gera o PDF sem depender do subsistema de impressao do Qt.
+reportlab>=4.2,<5.0

@@ -1,0 +1,13 @@
+{
+    "boot_scan": true,
+    "category_weights": {
+        "1 - Servidores": 3
+    },
+    "concurrency": 40,
+    "export_dir": "",
+    "ping_timeout_ms": 1000,
+    "report_retention_days": 180,
+    "schedule_enabled": true,
+    "schedule_time": "08:00",
+    "topology_map": {}
+}
